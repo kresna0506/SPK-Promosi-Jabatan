@@ -3,7 +3,7 @@
 Proyek akhir praktikum mata kuliah Sistem Cerdas dan Pendukung Keputusan (SCPK) yang membangun aplikasi Sistem Pendukung Keputusan berbasis Python untuk mengevaluasi dan memeringkatkan kandidat promosi jabatan karyawan menggunakan metode **Fuzzy Inference System (FIS) Mamdani**.
 
 ## Pratinjau Aplikasi
-![Gambaran Proyek SPK Promosi Jabatan](gambaran-projek.jpeg)
+![Gambaran Proyek SPK Promosi Jabatan](Gambaran-Projek.jpeg)
 
 ## Fitur & Struktur Modul Aplikasi
 Aplikasi dibangun secara modular dengan pemisahan antara mesin perhitungan logika fuzzy dan antarmuka tiap halaman:
